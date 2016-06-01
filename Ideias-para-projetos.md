@@ -10,6 +10,6 @@ Isso é um projetinho ideal pra quem tá querendo aprender web e quer fazer um H
 
 **Erick Mendonça [01.06.16 via Telegram]**
 
-Django posso hospedar lá [no servidor do GDG] e Flask toda tranquilo no Google App Engine.
+Django posso hospedar lá [no servidor do GDG] e Flask roda tranquilo no Google App Engine.
 
 No nível free tá bom pra gente.
