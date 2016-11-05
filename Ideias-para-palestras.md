@@ -4,7 +4,12 @@ Pessoas que nunca palestraram geralmente têm alguma dificuldade para encontrar 
 * PEP 8
 * [Python Data Model](https://docs.python.org/3/reference/datamodel.html)
 * Expressões Regulares (RegExp)
-* IPython
+* IPython e Jupyter
 * Python no Windows (instalação de bibliotecas, linha de comando etc.)
 * Painel/mesa redonda sobre oportunidades de trabalho com Python
+  * Oportunidades para trabalhar com Python em Sergipe (presencial, remoto, empreender...)
+* Contribuições em projetos open source: Por que? Como?  
+* Como contribuir para projetos open source sem programar?
+* [PyBee](http://pybee.org/) --> apps Python em qualquer lugar (mobile, desktop etc.)
+
 
