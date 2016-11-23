@@ -13,6 +13,7 @@ Pessoas que nunca palestraram geralmente têm alguma dificuldade para encontrar 
 * [PyBee](http://pybee.org/) --> apps Python em qualquer lugar (mobile, desktop etc.)
 * Telegram bots (dicas)
 * Debug no Python [logging](https://docs.python.org/3/library/logging.html)
+* Pelican (mini-tutorial)
 * Python e orientação a objetos
 
 
