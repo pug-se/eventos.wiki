@@ -11,5 +11,8 @@ Pessoas que nunca palestraram geralmente têm alguma dificuldade para encontrar 
 * Contribuições em projetos open source: Por que? Como?  
 * Como contribuir para projetos open source sem programar?
 * [PyBee](http://pybee.org/) --> apps Python em qualquer lugar (mobile, desktop etc.)
+* Telegram bots (dicas)
+* Debug no Python [logging](https://docs.python.org/3/library/logging.html)
+* Python e orientação a objetos
 
 
