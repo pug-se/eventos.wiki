@@ -3,6 +3,9 @@ Pessoas que nunca palestraram geralmente têm alguma dificuldade para encontrar 
 * Decorators
 * PEP 8
 * [Python Data Model](https://docs.python.org/3/reference/datamodel.html)
+* Empacotando sua aplicação Python
+  * Criação do `setup.py`
+  * Envio para o PyPI
 * Expressões Regulares (RegExp)
 * IPython e Jupyter
 * Python no Windows (instalação de bibliotecas, linha de comando etc.)
@@ -15,4 +18,3 @@ Pessoas que nunca palestraram geralmente têm alguma dificuldade para encontrar 
 * Debug com o Python [logging](https://docs.python.org/3/library/logging.html)
 * Python e orientação a objetos
 * Pelican (mini-tutorial)
-
